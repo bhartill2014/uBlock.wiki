@@ -9,7 +9,7 @@ __- Dynamic Filter__ : A [dynamic filter](https://www.juniper.net/documentation/
 
 __- Host__ : A [host](https://en.wikipedia.org/wiki/Host_(network)) is couple of files that are transmitted to user the user computer when he calls the website. Therefore, host is where the website located on a server.
 
-__- NOOP__ : A [NOOP](https://en.wikipedia.org/wiki/NOP) is short form for no operation. 
+__- NOOP__ : A [NOOP](https://en.wikipedia.org/wiki/NOP) is short form for (no operation). 
 NOOP is a programming language statement or computer protocol command that does nothing. 
 
 __- Site__ : A site (also known as a [website](https://en.wikipedia.org/wiki/Website)) is a collection of related web pages, including multimedia content typically identified with a common domain name.  
